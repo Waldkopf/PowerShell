@@ -1,0 +1,15 @@
+cls
+# Import the SqlServer module
+Import-Module SqlServer
+
+# Define the server instance name
+$ServerInstance = "Lenovo-home"
+
+# Define the database name
+$DatabaseName = "MH2"
+
+# Define the backup file name
+$BackupFileName = "C:\temp\MH2.bak"
+
+# Perform the backup operation
+Backup-SqlDatabase -ServerInstance $ServerInstance -Database $DatabaseName -BackupFile $BackupFileName -BackupAction Database 
